@@ -41,7 +41,7 @@ src/
    Create `.env` file:
    ```
    PORT=3000
-   MONGODB_URI=mongodb://localhost:27017/event-organiser
+   MONGODB_URI=YOUR_CONNECTION_STRING
    ```
 
 3. **Run the server**
